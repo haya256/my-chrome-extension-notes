@@ -23,6 +23,8 @@ Chrome 拡張機能本体の機能のほか、Chrome 拡張機能と一緒によ
 
 | 記事 | 内容 |
 |---|---|
+| [manifest.json の書き方](docs/01-manifest.md) | 拡張機能の設定ファイル manifest.json の必須項目・よく使う項目・例 |
+| [content_scripts の matches の書き方](docs/02-content-scripts-matches.md) | コンテンツスクリプトを動かすページの指定。*://*/* の範囲、サイトを絞る理由と方法、JS での URL の判定 |
 
 <!-- toc:end -->
 

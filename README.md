@@ -82,6 +82,8 @@ claude
 
 | ファイル | 内容 |
 |---|---|
+| `docs/01-manifest.md` | 拡張機能の設定ファイル manifest.json の必須項目・よく使う項目・例 |
+| `docs/02-content-scripts-matches.md` | コンテンツスクリプトを動かすページの指定。*://*/* の範囲、サイトを絞る理由と方法、JS での URL の判定 |
 
 <!-- toc:end -->
 
