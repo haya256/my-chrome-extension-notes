@@ -1,0 +1,12 @@
+{
+  "name": "my-chrome-extension-notes",
+  "subject": "Chrome 拡張機能",
+  "owner_org": "Google",
+  "support_name": "Chrome for Developers",
+  "support_url": "https://developer.chrome.com/docs/extensions",
+  "description": "Chrome 拡張機能の使い方・設定方法をまとめた、自分用の非公式メモ",
+  "github": "haya256/my-chrome-extension-notes",
+  "author": "haya256",
+  "template_repo": "haya256/my-notes-template",
+  "is_template": false
+}
